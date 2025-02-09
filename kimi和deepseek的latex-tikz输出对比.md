@@ -52,7 +52,7 @@ kimi的图完全画错了,主要是没算出正确坐标
 \end{document}
 ```
 deepseek的四棱锥图画对了，但高不对
-```
+```latex
 \documentclass{standalone}
 \usepackage{tikz}
 \begin{document}
@@ -95,4 +95,7 @@ deepseek的四棱锥图画对了，但高不对
 
 \end{document}
 ```
+![kimi 2025-02-09 094634](https://github.com/user-attachments/assets/120bd515-3fb9-4d8b-b982-32c92cf16817)
+![deepseek](https://github.com/user-attachments/assets/1b6d1c76-511c-400d-a80c-0d336b808b64)
+![a](https://github.com/user-attachments/assets/82dc1461-15b2-4ec1-ab96-a7d4d8e6e5a4)
 
