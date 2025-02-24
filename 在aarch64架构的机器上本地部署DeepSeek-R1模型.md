@@ -42,8 +42,8 @@ sudo docker run -v/shujv/par:/par -it --name mc -e POSTGRES_HOST_AUTH_METHOD=tru
 
 将ollama可执行文件和库文件复制到宿主机`/shujv/par`。
 ```bash
-cp /usr/local/bin/ollama /par/bin/ollama
-cp /usr/local/lib/ollama /par/lib/ollama 
+cp /usr/local/bin/ollama /shujv/par/bin/ollama
+cp /usr/local/lib/ollama /shujv/par/lib/ollama 
 ```
 3.3 手动安装Ollama
 
