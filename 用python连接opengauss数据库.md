@@ -109,3 +109,22 @@ _ : %5f
 >>> print(get_table())
 [(1,), (3,), (5,), (7,), (9,)]
 ```
+使用clickhouse连接open gaussdb很简单：
+```sql
+omm@DESKTOP-59T6U68:/par$ ch/clickhouse
+ClickHouse local version 25.1.1.1731 (official build).
+
+:) SELECT * FROM postgresql('127.0.0.1', 'omm', 't', 'omm', 'Abcd@123');
+
+SELECT *
+FROM postgresql('127.0.0.1', 'omm', 't', 'omm', 'Abcd@123')
+
+Query id: d7d11df2-58e7-4a1a-941e-8a43829ca7a9
+
+   ┌─a─┬─b─┐
+1. │ 1 │ a │
+2. │ 2 │ b │
+   └───┴───┘
+
+2 rows in set. Elapsed: 0.116 sec.
+```
