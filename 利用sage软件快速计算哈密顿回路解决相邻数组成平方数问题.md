@@ -8,8 +8,9 @@ docker pull docker.1ms.run/sagemath/sagemath:latest
 docker run -it -d -v/mnt/c/d:/par --name sage docker.1ms.run/sagemath/sagemath:latest
 
 docker exec -it sage bash
-
+```
 ## 二、在命令行输入sage进入交互界面
+```
 sage@bf8a8e869acb:~$ sage
 ┌────────────────────────────────────────────────────────────────────┐
 │ SageMath version 10.5, Release Date: 2024-12-04                    │
