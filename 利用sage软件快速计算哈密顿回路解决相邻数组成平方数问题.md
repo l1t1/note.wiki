@@ -20,7 +20,7 @@ sage@bf8a8e869acb:~$ sage
 针对如下问题：请把数字从1到33放到圆周上，没有重复，每个相邻对之和都是一个平方数，请从1开始输出这个序列，用过Deepseek和Le Chat写的回溯法程序，总是不够高效，
 Moritz Firsching发表在[数学溢出论坛](https://mathoverflow.net/questions/199677/arranging-numbers-from-1-to-n-such-that-the-sum-of-every-two-adjacent-number)上的回帖，利用sage程序可以高效解决。
 但我复制代码后执行出错`ValueError: cannot add edge from 4 to 4 in graph without loops`。经过分析，我把程序增加一处，判断顶点不同`and i!=p-i`，就不报错了。
-```
+```python
 def getgraph(n,N,path):
     powers=[(i+1)^N for i in range(ceil((2*n)^(1/N)))]
     G=Graph()
@@ -38,17 +38,22 @@ def getgraph(n,N,path):
     G.add_edges(edges)
     return G
 
-path=False
+path=False #得出哈密顿回路
 n=473
 N=3
-time G=getgraph(n,N,path)
+G=getgraph(n,N,path)
 time hami=G.hamiltonian_cycle()
+print ([l[(i+l.index(int(not(path))))%len(l)] for i in range(int(path),len(l))])
 
-l=hami.cycle_basis()[0]
-print [l[(i+l.index(int(not(path))))%len(l)] for i in range(len(l))]
+path=True #得出哈密顿路径
+n=25
+N=2
+G=getgraph(n,N,path)
+time hami=G.hamiltonian_cycle()
+print ([l[(i+l.index(int(not(path))))%len(l)] for i in range(int(path),len(l))])
 ```
 并把原计算473个相邻数之和组成立方数改为计算1~100的每对相邻数组成平方数`N=2`，执行后得到如下结果:
-```
+```python
 sage: path=False
 sage: n=100
 sage: N=2
