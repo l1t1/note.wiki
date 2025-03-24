@@ -7,7 +7,7 @@ sage是一种能解决这种问题的工具，但对于专门的问题显得太�
 
 LKH工具既能解决TSP，也能解决HCP，正合适。所以下面介绍它的使用方法。
 
-LKH的官方网站是http://webhotel4.ruc.dk/~keld/research/LKH-3/，提供了源代码和可执行文件下载。
+LKH的官方网站是http://webhotel4.ruc.dk/~keld/research/LKH-3/ ，提供了源代码和可执行文件下载。
 
 源代码 http://webhotel4.ruc.dk/~keld/research/LKH-3/LKH-3.0.13.tgz
 
