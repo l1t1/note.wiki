@@ -42,11 +42,11 @@ t=time.time();f=math.factorial(100000);print(time.time()-t);s=str(f);print(len(s
 0.2145977020263672
 """
 
-t=time.time();f=gmp.fib(2000000);print(time.time()-t);s=str(f);print(len(s),s[:20]);print(time.time()-t);
+t=time.time();f=gmp.factorial(100000);print(time.time()-t);s=str(f);print(len(s),s[:20]);print(time.time()-t);
 """
-0.003053426742553711
-417975 85312949175076415430
-0.019646406173706055
+0.0056154727935791016
+456574 28242294079603478742
+0.024372339248657227
 """
 
 def fib(n):
