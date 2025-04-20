@@ -1,4 +1,5 @@
-```
+首个实现已经很高效，但后面理解我的改进有偏差，花了二个提示纠偏
+```python
 #引导deepseek实现一个高效算自然对数的底e的高精度算法
 
 from decimal import Decimal, getcontext
