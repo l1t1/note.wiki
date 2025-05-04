@@ -78,3 +78,12 @@ string RunTest(int n)
        return a.ToString();
      }
 ```
+后记：我自行在搜索引擎中找error CS0246的解决办法，查看微软.NET程序集文档，甚至用.net reflector 反编译工具查看System.Numerics.dll里面是有BigInteger的。花了很久没有结果。
+
+而继续提问很快得到解答，看来，现在解决此类问题，问AI比人工搜索靠谱。
+
+关键的编译选项是 `/r:System.Numerics.dll`或`/reference:System.Numerics.dll` , 就像gcc编译调用数学库的程序要加-lm参数一样。其实这个命令行参数csc /?就能看到解释 从指定的程序集文件引用元数据，但“程序集”这个名字对于不熟悉c#的我太陌生了。
+```
+csc -define:DEBUG -optimize -out:msfact10w.exe Fact.cs /r:System.Numerics.dll
+```
+编译结果是，System.Numerics的BigInteger速度不如Skyiv.Numeric.BigInteger。上述程序计算要用1秒，输出字符串还另要2秒，差距有点大。
